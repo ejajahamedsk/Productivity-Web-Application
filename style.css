@@ -1,0 +1,247 @@
+:root{
+    --pri:#B2B0E8;
+    --sec:#1A2A80;
+    --tri1:#7A85C1;
+    --tri2:#3B38A0;
+}
+
+@font-face {
+    font-family: bold;
+    src: url(./fonts/fonnts.com-Aeonik-Bold.ttf);
+}
+@font-face {
+    font-family: regular;
+    src: url(./fonts/fonnts.com-Aeonik-Regular.ttf);
+}
+
+*{
+margin:0%;
+padding:0%;
+box-sizing: border-box;
+color: white;
+font-family: bold;
+}
+html,body{
+width: 100%;
+height: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: var(--sec);
+    position: relative;
+}
+nav{
+   position: fixed; 
+   width: 100%;
+   height: 60px;
+   background-color: var(--tri2);
+}
+section.allelem{
+    height: 100%;
+    width: 100%;
+    padding: 40px;
+    padding-top: 80px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 40px;
+
+}
+.elem{
+    background-color: var(--pri);
+    border-radius: 10px;
+    font-size: 30px;
+    height: 400px;
+    width: 300px;
+    overflow: hidden;
+    position: relative;
+    transition: all ease 0.2s;
+    cursor: pointer;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.2);
+}
+.elem img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.elem h2{
+    position: absolute;
+    bottom: 4%;
+    font-weight: 500;
+    font-size: 33px;
+    right: 5%;
+    font-family: regular;
+
+}
+.elem:active{
+    scale: 0.97;
+}
+.fullelem{
+    height: 100%;
+    width: 100%;
+    background-color: var(--sec);
+    padding: 40px;
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+.back{
+    position: absolute;
+    right: 5%;
+    background-color: red;
+    border-radius: 10px;
+    padding: 10px 20px;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.back:active{
+    scale: 0.97;
+    
+}
+.todo-list-fullpage{
+
+    display: block;
+}
+.todo-list-fullpage h2{
+    font-size: 65px;
+}
+.todo-list-fullpage .todo-container{
+    height: 80%;
+    width: 100%;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.todo-list-fullpage .todo-container .addtask{
+    width: 33%;
+    background-color: var(--tri1);
+    height: 100%;
+    border-radius: 20px;
+}
+.todo-list-fullpage .todo-container .alltask{
+    width: 65%;
+    background-color: var(--tri1);
+    height: 100%;
+    border-radius: 20px;
+}
+.todo-list-fullpage .todo-container .addtask form{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+
+}
+.todo-container .addtask form input#task-input{
+    padding: 10px 20px;
+    width: 100%;
+    font-size: 28px;
+    background-color: rgb(227, 237, 255);
+    color: var(--sec);
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    margin-bottom: 20px;
+}
+.todo-container .addtask form textarea{
+    padding: 10px 20px;
+    width: 100%;
+    font-size: 28px;
+    background-color: rgb(227, 237, 255);
+    color: var(--sec);
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    margin-bottom: 20px;
+}
+.todo-container .addtask form button{
+    padding: 10px 20px;
+    width: 100%;
+    font-size: 28px;
+    background-color: green;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    margin-bottom: 20px;
+    transition: all ease 0.3s;
+
+}
+
+.todo-container .addtask form button:active{
+    scale: 0.96;
+}
+
+.todo-list-fullpage .todo-container .alltask{
+    width: 65%;
+    background-color: var(--tri1);
+    height: 100%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+    gap: 10px;
+    overflow: auto;
+}
+.task{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    background-color: rgb(227, 237, 255);
+    padding: 20px 40px;
+    border-radius: 5px;
+}
+.task h5{
+    color: var(--sec);
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+}
+.task h5 span{
+    color: white;
+    background-color: red;
+    font-size: 30px;
+    display: flex;
+    border-radius: 50px;
+    font-size: 10px;
+    padding: 3px 5px;
+    align-items: center;
+    gap: 16px;
+}
+.task h5 span.true{
+    opacity: 1;
+}
+.task h5 span.false{
+    opacity: 0;
+}
+.task button{
+    padding: 15px 30px;
+    background-color: green;
+    border-radius: 5px;
+    color: white;
+    font-size: 18px;
+    border: none;
+    font-weight: 600;
+
+}
+
+.mark-imp{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+    width: 100%;
+    padding: 10px 10px;
+    margin-bottom: 20px;
+}
+.mark-imp input{
+    scale: 1.7;
+}
+.mark-imp label{
+    font-size: 20px;
+}
